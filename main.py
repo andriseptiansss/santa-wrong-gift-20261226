@@ -4,8 +4,8 @@ import os
 
 TEXT = (
     "Ho ho ho, sorry kiddo. Your letter said drone, my 400-year-old glasses "
-    "read scone. There's a blueberry scone under your tree, gift receipt "
-    "taped to the bag."
+    "read scone. There's a blueberry scone under the tree, receipt "
+    "taped right to the bag."
 )
 
 
